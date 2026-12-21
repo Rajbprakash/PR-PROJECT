@@ -1,0 +1,7 @@
+ "ENGINE": "django.db.backends.mysql",
+
+        "NAME": 'prstore_db',
+        "USER": 'root',
+        "PASSWORD": 'prakash@6383499113@1234',
+        "HOST":  'localhost',
+        "PORT": '3306',
