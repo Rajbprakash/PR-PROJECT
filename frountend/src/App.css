@@ -1,0 +1,177 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f6fb;
+  font-family: Arial, sans-serif;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  background: #f4f6fb;
+}
+
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background: #14213d;
+  color: white;
+  padding: 25px 15px;
+  flex-shrink: 0;
+}
+
+.brand {
+  color: #20c4e8;
+  font-weight: bold;
+  padding: 10px;
+  margin-bottom: 35px;
+}
+
+.menu-label {
+  color: #aebbd2;
+  font-size: 12px;
+  margin: 15px 10px;
+}
+
+.menu {
+  width: 100%;
+  display: block;
+  border: none;
+  color: #e8edf6;
+  background: transparent;
+  text-align: left;
+  padding: 14px;
+  margin-bottom: 7px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.menu:hover,
+.menu.active {
+  background: #087cf0;
+  color: white;
+}
+
+.logout {
+  color: #ff9a9a;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.topbar {
+  height: 70px;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+  box-shadow: 0 2px 10px #00000010;
+}
+
+.stat-card {
+  border: none;
+  border-radius: 13px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.stat-card .card-body {
+  padding: 25px;
+}
+
+.stat-card h1 {
+  font-size: 38px;
+  font-weight: bold;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+}
+
+.table th,
+.table td {
+  padding: 13px;
+  white-space: nowrap;
+}
+
+.modal-backdrop-custom {
+  position: fixed;
+  inset: 0;
+  background: #0009;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  padding: 15px;
+}
+
+.form-modal {
+  width: 100%;
+  max-width: 550px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.dark-mode {
+  background: #182235;
+  color: white;
+}
+
+.dark-mode .topbar,
+.dark-mode .card,
+.dark-mode .card-header,
+.dark-mode .card-footer {
+  background: #26344b !important;
+  color: white;
+}
+
+.dark-mode .table {
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 175px;
+    padding: 15px 8px;
+  }
+
+  .brand {
+    font-size: 19px;
+  }
+
+  .menu {
+    font-size: 13px;
+    padding: 12px 7px;
+  }
+
+  .topbar {
+    padding: 0 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-shell {
+    display: block;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .main-content {
+    width: 100%;
+  }
+}

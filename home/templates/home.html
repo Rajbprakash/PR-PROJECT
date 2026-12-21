@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Django Home</title>
+</head>
+<body>
+    <h1>Welcome to home</h1>
+    <p>this is my first Django page.</p>
+</body>    
+</html>
+
+
+{% load static %}
+
+<html>
+<head>
+    <title>My Website</title>
+
+    <link rel="stylesheet"
+          href="{% static 'css/style.css'%}">
+
+</head>
+<body>
+    <h1>My Django Website</h1>
+
+    <script src="{% static 'js/script.js'%}"></script>
+</body>    
+</html>
+
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Home Page</title>
+    </head>
+    <body>
+        <h1>Welcome to Django</h1>
+
+        {% if message %}
+           { % for message in messages %}
+                <p>{{ message }}</p>
+           {% endfor %}
+        {% endif %}
+                 
+    </body>
+</html>
