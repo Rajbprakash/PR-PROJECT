@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!DOCTYPE html>
 <html>
 <head>
@@ -27,4 +28,35 @@
     </table>
     
 </body>    
+=======
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student details</title>
+</head>
+<body>
+    <h1>Student Details</h1>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Age</th>
+        </tr>
+
+        {% for student in data %}
+        <tr>
+            <td>{{ student.name }}</td>
+            <td>{{ student.email }}</td>
+            <td>{{ student.age }}</td>
+        </tr>
+        {% empty %}
+        <tr>
+            <td> colspan="3"No students Found</td>
+        </tr>
+        {% endfor %}
+    </table>
+    
+</body>    
+>>>>>>> bd70c220d9c092cce9302c01d24d4239fba38bc1
 </html>    

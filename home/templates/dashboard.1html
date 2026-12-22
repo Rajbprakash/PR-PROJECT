@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!DOCTYPE html>
 <html>
 <head>
@@ -8,4 +9,16 @@
     <h1>Welcome, {{ request.user.username }}!</h1>
     <p>Dashboard வேலை செய்கிறது.</p>
 </body>
+=======
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+</head>
+<body>
+    <h1>Welcome, {{ request.user.username }}!</h1>
+    <p>Dashboard வேலை செய்கிறது.</p>
+</body>
+>>>>>>> bd70c220d9c092cce9302c01d24d4239fba38bc1
 </html>
