@@ -1,16 +1,60 @@
-# React + Vite
+PR-PROJECT – Student & Employee Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Project Overview
 
-Currently, two official plugins are available:
+PR-PROJECT is a Full Stack Web Application developed using Django, Django REST Framework, React, and Bootstrap.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The application provides a dashboard to manage students, employees, departments, and products through a user-friendly interface.
 
-## React Compiler
+Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Backend: Python, Django
+- API: Django REST Framework
+- Frontend: React.js, HTML, CSS, JavaScript
+- UI Framework: Bootstrap
+- Database: Configured database
+- Version Control: Git and GitHub
 
-## Expanding the Oxlint configuration
+Main Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- User Registration and Login
+- Dashboard with Summary Cards
+- Student Management
+- Employee Management
+- Department Management
+- Product Management
+- Add, Edit, Delete, and Search Records
+- REST API Integration
+- Responsive User Interface
+
+Project Structure
+
+- "home/" – Django application
+- "frountend/" – React frontend (folder name may differ in your local project)
+- "employees/" – Employee images
+- "products/" – Product images
+- "profiles/" – Profile images
+- "manage.py" – Django project management
+
+Installation
+
+Backend
+
+pip install django djangorestframework django-cors-headers
+python manage.py migrate
+python manage.py runserver
+
+Frontend
+
+Open a new terminal and navigate to the frontend folder.
+
+npm install
+npm run dev
+
+Developer
+
+Prakash Raj
+
+GitHub Repository
+
+https://github.com/Rajbprakash/PR-PROJECT
